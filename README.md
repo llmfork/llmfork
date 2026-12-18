@@ -1,6 +1,6 @@
 # LLMFork — B2B DevOps & Cost-Control Gateway for AI Agents
 
-> **One key. 47 frontier, workhorse & open-weight models (`Anthropic` + `OpenAI` protocols), Zero-Storage RAM `Auto-Cache`, `60s` Loop Breaker, Context Cliff Guards, strict `BIGINT` microdollar accounting, and 7-network prepaid stablecoin settlement.**
+> **One key. `53` curated frontier, workhorse, open-weight & TEE models across `16` labs (`Anthropic` + `OpenAI` protocols), Zero-Storage RAM `Auto-Cache`, `60s` Loop Breaker, `200K` Context Cliff Guards, strict `BIGINT` microdollar accounting, and prepaid multi-chain stablecoin settlement.**
 
 - **Website:** [llmfork.com](https://llmfork.com)
 - **Developer Console:** [app.llmfork.com](https://app.llmfork.com)
@@ -12,17 +12,18 @@
 ## Verified Production Benchmark
 
 - **`DeepSeek V4.1 Flash` Coding Run:** **`-76.7%` observed bill drop** (`$5.07 → $1.18`, `454` agent requests, `~41.0M` tokens, `88.8%` KV-cache hit rate).
-- **Repeated Prompt Input Cost:** up to `~88%–97.5%` lower on Anthropic & OpenAI repeated system/tool prefixes via volatile RAM `Auto-Cache` (`0` bytes of prompts ever written to disk — strict Zero Data Retention).
+- **Repeated Prompt Input Cost:** volatile RAM `Auto-Cache` reduces **repeated prompt input token costs only** via `0.025x–0.05x` cache-read multipliers on supported routes (`0` bytes of prompts ever written to disk — strict Zero Data Retention; uncached input and output tokens bill at standard `1.00x` rates).
 
 ---
 
-## Official TypeScript Starter Repositories
+## Official Open-Source Repositories
 
 | Repository | Purpose | Target Tools |
 | :--- | :--- | :--- |
 | [**`claude-code-cost-guard`**](https://github.com/llmfork/claude-code-cost-guard) | KV-cache hygiene, `/v1/messages/count_tokens` 200K Cliff Guard, and isolated Haiku subagent delegation | `Claude Code`, `Cline` (Anthropic mode), `Cursor` |
 | [**`n8n-evolution-whatsapp-agent`**](https://github.com/llmfork/n8n-evolution-whatsapp-agent) | Importable `workflow.json` + typed Node.js 22 client combining Whisper, RAG embeddings & Dual-Protocol RAM `Auto-Cache` under one key | `n8n`, `Evolution API`, `Dify`, WhatsApp bots |
-| [**`llmfork-budget-guard`**](https://github.com/llmfork/llmfork-budget-guard) | Explicit opt-in `llmfork/budget-guard` triage routing, `85%` soft-cap downgrade & Glass-Box `X-LLMFork-*` telemetry | `OpenClaw`, background workers, classifiers |
+| [**`llmfork-budget-guard`**](https://github.com/llmfork/llmfork-budget-guard) | Explicit opt-in `llmfork/budget-guard` triage routing, `85%` soft-cap downgrade & Glass-Box `X-LLMFork-*` telemetry | `OpenClaw`, `Hermes` multi-agent harnesses, background workers |
+| [**`llmfork-mcp`**](https://github.com/llmfork/llmfork-mcp) | `@llmfork/mcp-server` (`4` tools + `2` resources) for live `53`-model lookup, deterministic `BIGINT` Auto-Cache savings estimation, and `$0.00` ping | `Claude Code`, `Cursor`, `Cline`, `MCP` clients |
 
 ---
 
@@ -50,6 +51,6 @@ Inspect returned Glass-Box headers:
 ## Architecture, Security & Payment Hubs
 
 - [Agent Integration Guides](https://llmfork.com/agents) · [Claude Code](https://llmfork.com/agents/claude-code) · [n8n](https://llmfork.com/agents/n8n) · [OpenClaw](https://llmfork.com/agents/openclaw)
-- [Models Catalog (47 Models)](https://llmfork.com/models) · [Transparent Pricing & Savings Calculator](https://llmfork.com/pricing)
-- [Prepaid Stablecoin Rails (7 Networks, `$5` min, `0%` fee on L2/BSC/TON)](https://llmfork.com/pay) · [PT-BR](https://llmfork.com/pt-br/pay) · [ES (LATAM)](https://llmfork.com/es/pay)
+- [Models Catalog (53 Models / 16 Labs)](https://llmfork.com/models) · [Transparent Pricing & Savings Calculator](https://llmfork.com/pricing)
+- [Prepaid Stablecoin Rails (`$5` min, `0%` LLMFork platform fee on L2/BSC/TON)](https://llmfork.com/pay) · [PT-BR](https://llmfork.com/pt-br/pay) · [ES (LATAM)](https://llmfork.com/es/pay)
 - **ZDR & Security Contacts:** zero prompt bodies stored on disk; report security or compliance inquiries to `support@llmfork.com`.
