@@ -1,6 +1,6 @@
 # LLMFork — B2B DevOps & Cost-Control Gateway for AI Agents
 
-> **One key. `53` curated frontier, workhorse, open-weight & TEE models across `16` labs (`Anthropic` + `OpenAI` protocols), Zero-Storage RAM `Auto-Cache`, `60s` Loop Breaker, `200K` Context Cliff Guards, strict `BIGINT` microdollar accounting, and prepaid multi-chain stablecoin settlement.**
+> **One key. `59` curated frontier, workhorse, open-weight & TEE models across `17` labs (`Anthropic` + `OpenAI` protocols), Zero-Storage RAM `Auto-Cache`, `60s` Loop Breaker, `200K` Context Cliff Guards, strict `BIGINT` microdollar accounting, and prepaid multi-chain stablecoin settlement.**
 
 - **Website:** [llmfork.com](https://llmfork.com)
 - **Developer Console:** [app.llmfork.com](https://app.llmfork.com)
@@ -22,8 +22,8 @@
 | :--- | :--- | :--- |
 | [**`claude-code-cost-guard`**](https://github.com/llmfork/claude-code-cost-guard) | KV-cache hygiene, `/v1/messages/count_tokens` 200K Cliff Guard, and isolated Haiku subagent delegation | `Claude Code`, `Cline` (Anthropic mode), `Cursor` |
 | [**`n8n-evolution-whatsapp-agent`**](https://github.com/llmfork/n8n-evolution-whatsapp-agent) | Importable `workflow.json` + typed Node.js 22 client combining Whisper, RAG embeddings & Dual-Protocol RAM `Auto-Cache` under one key | `n8n`, `Evolution API`, `Dify`, WhatsApp bots |
-| [**`llmfork-budget-guard`**](https://github.com/llmfork/llmfork-budget-guard) | Explicit opt-in `llmfork/budget-guard` triage routing, `85%` soft-cap downgrade & Glass-Box `X-LLMFork-*` telemetry | `OpenClaw`, `Hermes` multi-agent harnesses, background workers |
-| [**`llmfork-mcp`**](https://github.com/llmfork/llmfork-mcp) | `@llmfork/mcp-server` (`4` tools + `2` resources) for live `53`-model lookup, deterministic `BIGINT` Auto-Cache savings estimation, and `$0.00` ping | `Claude Code`, `Cursor`, `Cline`, `MCP` clients |
+| [**`llmfork-budget-guard`**](https://github.com/llmfork/llmfork-budget-guard) | Explicit opt-in `llmfork/budget-guard` triage routing, Task Budget Passes (`maxSpendUusd`, `SOFT_FINAL_TURN`, `HTTP 402 key_spend_cap_exceeded`, `In-Place Extend`), `85%` soft-cap downgrade & Glass-Box `X-LLMFork-*` telemetry | `OpenClaw`, `Hermes` multi-agent harnesses, background workers |
+| [**`llmfork-mcp`**](https://github.com/llmfork/llmfork-mcp) | `@llmfork/mcp-server` (`4` tools + `2` resources) for live `59`-model lookup, deterministic `BIGINT` Auto-Cache savings estimation, and `$0.00` ping | `Claude Code`, `Cursor`, `Cline`, `MCP` clients |
 
 ---
 
@@ -51,6 +51,6 @@ Inspect returned Glass-Box headers:
 ## Architecture, Security & Payment Hubs
 
 - [Agent Integration Guides](https://llmfork.com/agents) · [Claude Code](https://llmfork.com/agents/claude-code) · [n8n](https://llmfork.com/agents/n8n) · [OpenClaw](https://llmfork.com/agents/openclaw)
-- [Models Catalog (53 Models / 16 Labs)](https://llmfork.com/models) · [Transparent Pricing & Savings Calculator](https://llmfork.com/pricing)
+- [Models Catalog (59 Models / 17 Labs)](https://llmfork.com/models) · [Transparent Pricing & Savings Calculator](https://llmfork.com/pricing)
 - [Prepaid Stablecoin Rails (`$5` min, `0%` LLMFork platform fee on L2/BSC/TON)](https://llmfork.com/pay) · [PT-BR](https://llmfork.com/pt-br/pay) · [ES (LATAM)](https://llmfork.com/es/pay)
 - **ZDR & Security Contacts:** zero prompt bodies stored on disk; report security or compliance inquiries to `support@llmfork.com`.
