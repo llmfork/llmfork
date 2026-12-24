@@ -26,6 +26,7 @@
 | [**`llmfork-mcp`**](https://github.com/llmfork/llmfork-mcp) | `@llmfork/mcp-server` (`4` tools + `2` resources) for live `62`-model lookup, deterministic `BIGINT` Auto-Cache savings estimation, and `$0.00` ping | `Claude Code`, `Cursor`, `Cline`, `MCP` clients |
 | [**`llmfork-compare-benchmarks`**](https://github.com/llmfork/llmfork-compare-benchmarks) | Reproducible 3-arm KV-cache CLI benchmark (`direct_native_cache` vs `llmfork_cache_off` vs `llmfork_sticky_autocache`) in pure `BigInt` microdollars | Coding agents, CI cost audits, KV-cache verification |
 | [**`promptfoo-benchmarks`**](https://github.com/llmfork/promptfoo-benchmarks) | Reproducible Promptfoo coding, strict JSON, parallel tool-calling & authorized AppSec evaluation suites with fail-closed `BigInt` normalizer and verified 48-call DeepSeek V4.1 Flash 1214 vs 1017 summary | `Promptfoo`, agent evals, model migration audits |
+| [**`llmfork-run`**](https://github.com/llmfork/llmfork-run) | Zero-dependency process-bound CLI runner that mints capped `EPHEMERAL` keys (`sk-lfrk-eph-v1-...`) strictly in memory with sliding `idleTtlSec` and deterministic revocation on exit | `Claude Code`, coding CLIs, CI runners |
 
 ---
 
