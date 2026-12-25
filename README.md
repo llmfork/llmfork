@@ -27,6 +27,7 @@
 | [**`llmfork-compare-benchmarks`**](https://github.com/llmfork/llmfork-compare-benchmarks) | Reproducible 3-arm KV-cache CLI benchmark (`direct_native_cache` vs `llmfork_cache_off` vs `llmfork_sticky_autocache`) in pure `BigInt` microdollars | Coding agents, CI cost audits, KV-cache verification |
 | [**`promptfoo-benchmarks`**](https://github.com/llmfork/promptfoo-benchmarks) | Reproducible Promptfoo coding, strict JSON, parallel tool-calling & authorized AppSec evaluation suites with fail-closed `BigInt` normalizer and verified 48-call DeepSeek V4.1 Flash 1214 vs 1017 summary | `Promptfoo`, agent evals, model migration audits |
 | [**`llmfork-run`**](https://github.com/llmfork/llmfork-run) | Zero-dependency process-bound CLI runner that mints capped `EPHEMERAL` keys (`sk-lfrk-eph-v1-...`) strictly in memory with sliding `idleTtlSec` and deterministic revocation on exit | `Claude Code`, coding CLIs, CI runners |
+| [**`n8n-nodes-llmfork`**](https://github.com/llmfork/n8n-nodes-llmfork) | Zero-runtime-dependency MIT community n8n node (`chatCompletion`, `embeddings`, `transcribeAudio`, `ping`, `listModels`) with `Auto-Cache`, `X-LLMFork-Tag`, fallback chains, `llmfork/budget-guard`, and `BigInt` microdollar telemetry | `n8n`, `Evolution API`, WhatsApp agencies |
 
 ---
 
